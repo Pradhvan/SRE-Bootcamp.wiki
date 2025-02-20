@@ -2,7 +2,7 @@
 
 All code here are tagged based on certain milestones from the [One2N | SRE Bootcamp](https://one2n.io/sre-bootcamp/sre-bootcamp-exercises). 
 
-The only difference here is that the problem statement is changed to 👇🏾 
+The only difference here is that the problem statement of [exercise](https://one2n.io/sre-bootcamp/sre-bootcamp-exercises/1-create-a-simple-rest-api) is changed to 👇🏾 
 
 
 ### **Tales of a Fourth Grade API**
@@ -71,6 +71,7 @@ The REST API should provide the following functionalities:
 - **Testing:**
 
   - Write unit tests for API endpoints
+  - Try to have the code coverage above 60%. 
 
 ## **Repository & Deliverables**
 
